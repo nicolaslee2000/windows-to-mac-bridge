@@ -1,0 +1,18 @@
+{
+  "slug": "amesim",
+  "name": "Amesim 2604",
+  "version": "2604",
+  "data_dir": "WindowsToMacBridge/amesim-2604",
+  "program": "/windows/system32/cmd.exe",
+  "roles": {
+    "setup64.exe": "setup",
+    "install.exe": "installer",
+    "javaw.exe": "installer",
+    "java.exe": "installer",
+    "amesim.exe": "app",
+    "amecustom.exe": "editor",
+    "amerun.exe": "solver"
+  },
+  "wrapper": "Amesim 2604 Bridge.app",
+  "identifier_prefix": "com.sikarugir.Amesim2604Bridge"
+}

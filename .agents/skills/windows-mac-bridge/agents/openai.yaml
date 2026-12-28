@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows to Mac Bridge"
+  short_description: "Test Windows apps on macOS and preserve working recipes"
+  default_prompt: "Use $windows-mac-bridge to diagnose this Windows app on the Mac and verify a reproducible launch."
